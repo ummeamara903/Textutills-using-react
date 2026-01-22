@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|c:\\users\\perfect\\source\\repos\\papermaker\\repository\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|solutionrelative:repository\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|c:\\users\\perfect\\source\\repos\\papermaker\\interface\\iorganizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|solutionrelative:interface\\iorganizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|c:\\users\\perfect\\source\\repos\\papermaker\\dto\\organizationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|solutionrelative:dto\\organizationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|c:\\users\\perfect\\source\\repos\\papermaker\\repository\\classrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|solutionrelative:repository\\classrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|c:\\users\\perfect\\source\\repos\\papermaker\\repository\\branchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|solutionrelative:repository\\branchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|c:\\users\\perfect\\source\\repos\\papermaker\\controller\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5A6A90C-58CD-4E58-9F51-A2BFC6FD08B5}|PaperMaker.csproj|solutionrelative:controller\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IOrganizationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Interface\\IOrganizationRepository.cs",
+              "RelativeDocumentMoniker": "Interface\\IOrganizationRepository.cs",
+              "ToolTip": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Interface\\IOrganizationRepository.cs",
+              "RelativeToolTip": "Interface\\IOrganizationRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T06:48:37.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrganizationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Dto\\OrganizationDto.cs",
+              "RelativeDocumentMoniker": "Dto\\OrganizationDto.cs",
+              "ToolTip": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Dto\\OrganizationDto.cs",
+              "RelativeToolTip": "Dto\\OrganizationDto.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAwAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T10:12:44.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Repository\\ClassRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ClassRepository.cs",
+              "ToolTip": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Repository\\ClassRepository.cs",
+              "RelativeToolTip": "Repository\\ClassRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T10:12:37.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClassController.cs",
+              "DocumentMoniker": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Controller\\ClassController.cs",
+              "RelativeDocumentMoniker": "Controller\\ClassController.cs",
+              "ToolTip": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Controller\\ClassController.cs",
+              "RelativeToolTip": "Controller\\ClassController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T10:10:24.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BranchRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Repository\\BranchRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\BranchRepository.cs",
+              "ToolTip": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Repository\\BranchRepository.cs",
+              "RelativeToolTip": "Repository\\BranchRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T10:09:15.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrganizationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Repository\\OrganizationRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\OrganizationRepository.cs",
+              "ToolTip": "C:\\Users\\Perfect\\source\\repos\\PaperMaker\\Repository\\OrganizationRepository.cs",
+              "RelativeToolTip": "Repository\\OrganizationRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-30T16:47:29.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

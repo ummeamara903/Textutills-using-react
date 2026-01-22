@@ -1,15 +1,19 @@
 import './App.css';
-import {
-  BrowserRouter as Router,
-  Routes,
-  Route,
-} from 'react-router-dom';
-
 import Navbar from './component/Navbar';
 import Alert from './component/Alert';
 import Textarea from './component/Textarea';
 import Aboutus from './component/Aboutus';
 import React, { useState } from 'react';
+{/*
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+} from 'react-router-dom';
+ */}
+
+
+
 
 function App() {
   const [mode, setmode] = useState('light'); // Whether dark mode is enabled or not
@@ -21,69 +25,69 @@ function App() {
       setalert(null);
     }, 2000);
   };
+const removebodyclasses =()=>{
+  document.body.classList.remove('bg-light')  
+  document.body.classList.remove('bg-dark')  
+  document.body.classList.remove('bg-primary')
+  document.body.classList.remove('bg-danger')
+  document.body.classList.remove('bg-success')
+  document.body.classList.remove('bg-warning')
 
-  const togglemode = () => {
+}
+  const togglemode = (cls) => {
+    removebodyclasses();
+    console.log(cls)
+    document.body.classList.add('bg-' +cls)
     if (mode === 'light') {
+    
       setmode('dark');
       document.body.style.backgroundColor = 'grey';
       showalert('Dark mode has been enabled', 'Success');
-      document.title = 'Textutills - Dark Mode';
-       /*  setInterval(()=>{
-              document.title='Textuttile is amazing'
-         },2000)
-        
-         setInterval(()=>{
-              document.title='Download textuttil right now '
-         },1500)*/
+      document.title = 'Textutils - Dark Mode';
     } else {
       setmode('light');
       document.body.style.backgroundColor = 'white';
       showalert('Light mode has been enabled', 'Success');
-      document.title = 'Textutills - Light Mode';
+      document.title = 'Textutils - Light Mode';
     }
   };
 
   return (
     <>
-      <div>
-       
-
-       
-
-        {/* Router Configuration */}
-        <Router>
-           {/* Navbar */}
+     { /*<Router>*/}
+        {/* Navbar */}
         <Navbar
-          title="Textutills"
-          abouttext="About Textutills"
+          title="Textutils"
+          abouttext="AboutTextutils"
           home="Home"
           mode={mode}
           togglemode={togglemode}
         />
-         
-          <Routes>
-            {/* Alert */}
-         <Alert alert={alert} />
-            {/* Default Route */}
+
+        {/* Alert Component */}
+        <Alert alert={alert} />
+
+        {/* Routes */}
+        <div className="container my-3">
+          {/* <Routes>
             <Route
               path="/"
-              element={
+              element={ */}
                 <Textarea
-                  heading="Write Something Here"
+                  heading="Try Textuttils-Word Counter,Character counter ,Lowercase to Uppercase ,Uppercase to Lowercase"
                   mode={mode}
                   togglemode={togglemode}
                   showalert={showalert}
-                />
-              }
-            />
-
-            {/* About Us Route */}
-            <Route path exact ="/aboutus" element={<Aboutus />} />
-          </Routes>
-        </Router>
-      </div>
+                /></div>
+              {/* }
+            /> */}
+            {/* <Route path="/aboutus" element={<Aboutus />} />
+          </Routes> */}
+        
+      {/* </Router> */}
+      <Aboutus  mode={mode}/>
     </>
   );
-} 
+}
 
 export default App;

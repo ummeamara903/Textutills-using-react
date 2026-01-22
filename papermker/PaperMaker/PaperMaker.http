@@ -1,0 +1,6 @@
+@PaperMaker_HostAddress = http://localhost:5206
+
+GET {{PaperMaker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

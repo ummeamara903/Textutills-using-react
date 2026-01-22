@@ -33,9 +33,10 @@ export default function Textarea(props) {
     setText(event.target.value);
   };
 const copytext=()=>{
-  var text=document.getElementById("mybox");
-  text.select();
-  navigator.clipboard.writeText(text.value);
+  // var text=document.getElementById("mybox");
+  // text.select();
+  navigator.clipboard.writeText(text);
+  document.getSelection().removeAllRanges(); //it will copy text without slecting the text
   props.showalert("Copied to clipboard","success");
 
 }
@@ -48,24 +49,24 @@ props.showalert("Extraspaces has been removed","success")
   return (
     <>
     <div className="container" style={{color: props.mode==='dark' ? 'white':'black'}}>
-      <h1>{props.heading}</h1>
+      <h1 className='my-2'>{props.heading}</h1>
       <div className="form-group">
-        <textarea className="form-control" id="mybox" rows="8" value={text} style={{backgroundColor: props.mode==='dark' ? 'grey':'white' ,color:props.mode==='dark' ? 'white':'black'}} onChange={handleOnChange}></textarea>
+        <textarea className="form-control" id="mybox" rows="8" value={text} style={{backgroundColor: props.mode==='dark' ? 'blue':'white' ,color:props.mode==='dark' ? 'white':'black'}} onChange={handleOnChange}></textarea>
       </div>
-      <button className="btn btn-primary  mx-1 my-2" onClick={handleUpClick}>Convert to Uppercase</button>
-      <button className="btn btn-primary mx-1 my-2" onClick={handleLoClick}>Convert to Lowercase</button>
-      <button className="btn btn-primary mx-1 my-2" onClick={handleSenClick}>Convert to Sentencecase</button>
-      <button className="btn btn-primary mx-1 my-2" onClick={handleclClick}>Clear text</button>
-      <button className="btn btn-primary mx-1 my-2" onClick={copytext}>Copy text</button>
-      <button className="btn btn-primary mx-1 my-2" onClick={handleExtraSpace}>Remove Extra Space</button>
+      <button  disabled={text.length===0} className="btn btn-primary  mx-1 my-1" onClick={handleUpClick}>Convert to Uppercase</button>
+      <button  disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={handleLoClick}>Convert to Lowercase</button>
+      <button  disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={handleSenClick}>Convert to Sentencecase</button>
+      <button  disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={handleclClick}>Clear text</button>
+      <button disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={copytext}>Copy text</button>
+      <button disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={handleExtraSpace}>Remove Extra Space</button>
 
     </div>
     <div className="container my-3" style={{color: props.mode==='light' ? 'black':'white'}}>
       <h2>Text summary </h2>
-      <p>{ text.split(" ").length} words and {text.length} characters`</p>
-     <p>{0.008 * text.split(" ").length} minutes to read</p>
+      <p>{ text.split(/\s+/).filter((element)=>{return element.length!==0}).length} words and {text.length} characters`</p>
+     <p>{0.008 * text.split(" ").filter((element)=>{return element.length!==0}).length} minutes to read</p>
      <h2>Preview</h2>
-     <p>{text.length>0? text:"Enter something to preview"}</p>
+     <p>{text.length>0? text:"Nothing to preview"}</p>
     </div>
   </>
   );
